@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Desktop/vosk-model-small-en-us-0.15"
+		},
+		{
+			"path": "../Desktop/vosk-model-small-en-us-0.15 2"
+		},
+		{
+			"path": "../Desktop/vosk-model-small-hi-0.22"
+		}
+	],
+	"settings": {}
+}
